@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "A React application for certificate verification",
   "main": "index.js",
-  "homepage": "https://KEDARAJ.github.io/certificate-verification-app",
+  "homepage": "https://Vaibhavkshirasagar.github.io/certificate-verification-app",
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
