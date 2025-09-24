@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/certificate-verification-app/static/js/main.6038c484.js",
+    "index.html": "/certificate-verification-app/index.html",
+    "main.6038c484.js.map": "/certificate-verification-app/static/js/main.6038c484.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.6038c484.js"
+  ]
+}
